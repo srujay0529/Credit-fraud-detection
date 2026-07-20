@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+imbalanced-learn
+xgboost
+shap
+streamlit
+joblib
+fpdf2
+python-docx
